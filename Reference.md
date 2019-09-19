@@ -1,5 +1,3 @@
-## Reference
-
 - [Mozilla Developer Network](https://developer.mozilla.org/) - Searchable web technology reference
 
   * [Learn HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML)
